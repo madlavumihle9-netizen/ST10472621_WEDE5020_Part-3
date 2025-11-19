@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services - Game Retail Store</title>
+  <meta name="description" content="Discover our delivery, installation, repair, and warranty services at Game Retail Store.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const btn = document.getElementById('nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  btn.addEventListener('click', () => {
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    nav.classList.toggle('open');
+  });
+
+  // Close on escape
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+</script>
+
+
+<body class="services-page">
+   <!-- Navigation -->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+    <a class="logo" href="Home Page.html">
+      <img src="IMAGES/Game pic.jpg" alt="Game Retail Store Logo" class="logo-mark">
+      <span class="logo-text">GameStore SA</span>
+    </a>
+    <!-- Mobile menu toggle (hamburger button) -->
+    <button id="nav-toggle" class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+      <span class="burger"></span>
+    </button>
+
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="Home Page.html">Home</a></li>
+        <li><a href="About Us.html">About Us</a></li>
+        <li><a href="Products.html">Products</a></li>
+        <li><a href="Services.html" class="active">Services</a></li>
+        <li><a href="Enquiry.html">Enquiry</a></li>
+        <li><a href="Contact Us.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<!-- page content continues -->
+
+<section id="search">
+  <input type="text" id="search-input" placeholder="Search Services" onkeyup="filterServices()">
+  </section>
+  
+  <main class="container">
+    <h1>Our Services</h1>
+    <div class="services-grid">
+  <a href="Delivery.html" class="service-card">
+    <i class="fas fa-truck"></i>
+    <h2>Delivery</h2>
+  </a>
+
+  <a href="Installation.html" class="service-card">
+    <i class="fas fa-tools"></i>
+    <h2>Installation</h2>
+  </a>
+
+  <a href="Repair.html" class="service-card">
+    <i class="fas fa-screwdriver-wrench"></i>
+    <h2>Repair Services</h2>
+  </a>
+
+  <a href="Warranty.html" class="service-card">
+    <i class="fas fa-shield-alt"></i>
+    <h2>Warranty & Returns</h2>
+  </a>
+  </div>
+  </main>
+
+  <script src="script.js"></script>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p>&copy; 2024 Game Retail Store. All Rights Reserved.</p>
+
+      <div class="footer-links">
+        <a href="Home Page.html">Home</a> |
+        <a href="About Us.html">About Us</a> |
+        <a href="Products.html">Products</a> |
+        <a href="Services.html">Services</a> |
+        <a href="Enquiry.html">Enquiry</a> |
+        <a href="Contact Us.html">Contact Us</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:info@gamestore.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script>
+  window.addEventListener("scroll", function() {
+    if (window.scrollY > 50) {
+      document.body.classList.add("scrolled");
+    } else {
+      document.body.classList.remove("scrolled");
+    }
+  });
+</script>
+</body>
+</html>

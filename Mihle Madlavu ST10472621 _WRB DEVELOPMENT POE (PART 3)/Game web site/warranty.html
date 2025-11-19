@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Warranty & Returns - Game Retail Store</title>
+  <meta name="description" content="Information about warranty coverage, return policies, and customer protection.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const btn = document.getElementById('nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  btn.addEventListener('click', () => {
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    nav.classList.toggle('open');
+  });
+
+  // Close on escape
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+</script>
+
+<body class="warranty-page">
+  <header>
+    <div class="header-left">
+    <img src="IMAGES/Game pic.jpg" alt="Game Store Logo" width="200">
+    </div>
+    <!-- Mobile menu toggle (hamburger button) -->
+    <button id="nav-toggle" class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+      <span class="burger"></span>
+    </button>
+
+    <!-- Hamburger toggle button -->
+    <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="Home Page.html">Home Page</a></li>
+        <li><a href="About Us.html">About Us</a></li>
+        <li><a href="Products.html">Products</a></li>
+        <li><a href="Services.html" class="active">Services</a></li>
+        <li><a href="Enquiry.html">Enquiry</a></li>
+        <li><a href="Contact Us.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <a href="Services.html" class="back-btn">&lt;</a>
+  <main class="container">
+    <h1>Warranty Support</h1>
+    <img src="IMAGES/warranty.jpg" alt="Warranty Support" class="service-img zoomable">
+    <p>Game offers extended warranties and protection plans to give customers peace of mind. These cover unexpected breakdowns and defects beyond the manufacturer's warranty, ensuring you get the best value and reliability from your purchases.</p>
+    <ul>
+      <li>Standard warranty coverage</li>
+      <li>Extended warranty options</li>
+      <li>Easy in-store claims process</li>
+      <li>Customer-friendly replacement/refund policy</li>
+    </ul>
+  </main>
+
+  <!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span id="lightbox-close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+
+  <script src="script.js"></script>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+        <p>&copy; 2024 Game Retail Store. All Rights Reserved.</p>
+
+        <div class="footer-links">
+        <a href="Home Page.html">Home</a> |
+        <a href="About Us.html">About Us</a> |
+        <a href="Products.html">Products</a> |
+        <a href="Services.html">Services</a> |
+        <a href="Enquiry.html">Enquiry</a> |
+        <a href="Contact Us.html">Contact Us</a>
+        </div>
+
+        <div class="footer-social">
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:info@gamestore.com"><i class="fas fa-envelope"></i></a>
+        </div>
+    </div>
+  </footer>
+  <script>
+  window.addEventListener("scroll", function() {
+    if (window.scrollY > 50) {
+      document.body.classList.add("scrolled");
+    } else {
+      document.body.classList.remove("scrolled");
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Game Retail Store</title>
+    <meta name="description" content="Learn more about Game Retail Store, our mission, values, and company background.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const btn = document.getElementById('nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  btn.addEventListener('click', () => {
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    nav.classList.toggle('open');
+  });
+
+  // Close on escape
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+</script>
+
+
+<body>
+  <!-- Navigation-->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="Home Page.html">
+        <img src="IMAGES/Game pic.jpg" alt="Game Retail Store Logo" class="logo-mark">
+        <span class="logo-text">GameStore SA</span>
+      </a>
+    <!-- Mobile menu toggle (hamburger button) -->
+      <button id="nav-toggle" class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+        <span class="burger"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="Home Page.html">Home</a></li>
+          <li><a href="About Us.html" class="active">About Us</a></li>
+          <li><a href="Products.html">Products</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="Enquiry.html">Enquiry</a></li>
+          <li><a href="Contact Us.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+
+  <!-- page content continues -->
+
+    <main class="container">
+        <!-- Company Overview -->
+        <section class="about-section">
+            <h1>About Game Retail Store</h1>
+            <h2>Company Overview</h2>
+            <img src="IMAGES/Company overview.jpg" alt="Company overview of Game Retail Store" class="about-img zoomable">
+            <p>Game is a well-known discount retailer that operates across South Africa and other African countries. Established in 1970, Game has become a household name by offering a wide range of products including electronics, appliances, groceries, furniture, sports gear, and household essentials. The store is part of the Massmart group, which is majority owned by Walmart Inc. This backing provides Game with strong international expertise, while still focusing on the needs of African consumers.</p>
+        </section>
+
+        <!-- Vision & Mission -->
+        <section class="about-section">
+            <h2>Vision & Mission</h2>
+            <h3>Our Vision</h3>
+            <img src="IMAGES/M&V.jpg" alt="Game Retail Store Vision" class="about-img zoomable">
+            <p>To be Africa's most trusted discount retailer by delivering value, variety, and accessibility to every customer. Game strives to maintain its reputation as a one-stop shop where shoppers can find everything from everyday groceries to big-ticket appliances under one roof.</p>
+
+            <h3>Our Mission</h3>
+            <img src="IMAGES/V&M.avif" alt="Game Retail Store Mission" class="about-img zoomable">
+            <p>To provide customers with quality products at affordable prices, supported by excellent service and convenient shopping experiences.</p>
+        </section>
+
+        <!-- Careers -->
+        <section class="about-section">
+            <h2>Careers at Game</h2>
+            <img src="IMAGES/Career.jpg" alt="Career opportunities at Game" class="about-img zoomable">
+            <p>Game offers career opportunities across retail, logistics, customer service, and management. As part of the Massmart group, Game provides training and development for employees, encouraging growth and career advancement. The company values teamwork, innovation, and customer-focused service. Employment opportunities range from in-store positions to corporate roles, making it an attractive employer for those passionate about retail and service excellence.</p>
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+      <span id="lightbox-close">&times;</span>
+      <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+    <div class="footer-container">
+        <p>&copy; 2024 Game Retail Store. All Rights Reserved.</p>
+
+        <div class="footer-links">
+        <a href="Home Page.html">Home</a> |
+        <a href="About Us.html">About Us</a> |
+        <a href="Products.html">Products</a> |
+        <a href="Services.html">Services</a> |
+        <a href="Enquiry.html">Enquiry</a> |
+        <a href="Contact Us.html">Contact Us</a>
+        </div>
+
+        <div class="footer-social">
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:info@gamestore.com"><i class="fas fa-envelope"></i></a>
+        </div>
+    </div>
+    </footer>
+    <script>
+  window.addEventListener("scroll", function() {
+    if (window.scrollY > 50) {
+      document.body.classList.add("scrolled");
+    } else {
+      document.body.classList.remove("scrolled");
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Game Retail Store</title>
+  <meta name="description" content="Explore our range of gaming products including consoles, accessories, and games.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const btn = document.getElementById('nav-toggle');
+  const nav = document.getElementById('primary-nav');
+  btn.addEventListener('click', () => {
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    nav.classList.toggle('open');
+  });
+
+  // Close on escape
+  document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+</script>
+
+<body>
+
+  <!-- Navigation-->
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+    <a class="logo" href="Home Page.html">
+      <img src="IMAGES/Game pic.jpg" alt="Game Retail Store Logo" class="logo-mark">
+      <span class="logo-text">GameStore SA</span>
+    </a>
+    <!-- Mobile menu toggle (hamburger button) -->
+    <button id="nav-toggle" class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+      <span class="burger"></span>
+    </button>
+
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="Home Page.html">Home</a></li>
+        <li><a href="About Us.html">About Us</a></li>
+        <li><a href="Products.html" class="active">Products</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="Enquiry.html">Enquiry</a></li>
+        <li><a href="Contact Us.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<!-- page content continues -->
+
+  <section id="search">
+  <input type="text" id="search-input" placeholder="Search Products" onkeyup="filterProducts()">
+  </section>
+
+
+  <main class="container">
+    <h1>Our Products</h1>
+
+    <!-- Electronics -->
+    <section class="products-section">
+      <h2>Electronics & Appliances</h2>
+      <p>Game offers a wide range of electronics and household appliances, including TVs, laptops, smartphones, refrigerators, washing machines, and small kitchen appliances.</p>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="IMAGES/smart tv.jpg" alt="Smart TV" class="zoomable">
+          <h3>Smart TV</h3>
+          <p class="price">R5,999</p>
+          <button class="quote-btn" onclick="openQuote('Mountain Bike')">Get a Quote</button>
+        </div>
+
+        <div class="product-card">
+          <img src="IMAGES/laptop.jpg" alt="Laptop" class="zoomable">
+          <h3>Laptop</h3>
+          <p class="price">R7,499</p>
+          <button class="quote-btn" onclick="openQuote('Mountain Bike')">Get a Quote</button>
+        </div>
+
+        <div class="product-card video-card">
+          <video controls>
+            <source src="IMAGES/Download.mp4" type="video/mp4">
+            Your browser does not support video.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Groceries -->
+    <section class="products-section">
+      <h2>Groceries</h2>
+      <p>Beyond electronics, Game also sells everyday groceries, making it a one-stop shop for families.</p>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="IMAGES/grocery.webp" alt="Groceries" class="zoomable">
+          <h3>Family Groceries</h3>
+          <p class="price">From R50</p>
+        </div>
+
+        <div class="product-card video-card">
+          <video controls>
+            <source src="IMAGES/food.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Furniture -->
+    <section class="products-section">
+      <h2>Furniture & Home</h2>
+      <p>Game stocks furniture and home essentials such as sofas, dining sets, beds, and décor items.</p>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="IMAGES/3-seater sofa.webp" alt="Sofa" class="zoomable">
+          <h3>3-Seater Sofa</h3>
+          <p class="price">R3,999</p>
+          <button class="quote-btn" onclick="openQuote('Mountain Bike')">Get a Quote</button>
+        </div>
+
+        <div class="product-card video-card">
+          <video controls>
+            <source src="IMAGES/home.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="product-card video-card">
+          <video controls>
+            <source src="IMAGES/home (2).mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sports -->
+    <section class="products-section">
+      <h2>Sports & Outdoor</h2>
+      <p>Game provides sports equipment, camping essentials, bicycles, and outdoor accessories.</p>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <img src="IMAGES/mountain bicycle.jpg" alt="Mountain Bike" class="zoomable">
+          <h3>Mountain Bike</h3>
+          <p class="price">R2,499</p>
+          <button class="quote-btn" onclick="openQuote('Mountain Bike')">Get a Quote</button>
+        </div>
+
+        <div class="product-card video-card">
+          <video controls>
+            <source src="IMAGES/outdoor.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="product-card video-card">
+          <video controls>
+            <source src="IMAGES/outdoor (2).mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quote Popup -->
+<div id="quotePopup" class="quote-popup">
+  <div class="quote-content">
+    <span class="close-btn" onclick="closeQuote()">&times;</span>
+    <h2>Request a Quote</h2>
+
+    <form action="https://formspree.io/f/xqanpjwo" method="POST">
+      <label>Your Name</label>
+      <input type="text" name="name" required>
+
+      <label>Your Email</label>
+      <input type="email" name="email" required>
+
+      <label>Product</label>
+      <input type="text" id="quote-product" name="product" readonly>
+
+      <label>Message</label>
+      <textarea name="message" placeholder="Any additional details?" rows="4"></textarea>
+
+      <button type="submit">Submit Quote Request</button>
+    </form>
+  </div>
+</div>
+
+
+  <!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span id="lightbox-close">&times;</span>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p>&copy; 2024 Game Retail Store. All Rights Reserved.</p>
+
+      <div class="footer-links">
+        <a href="Home Page.html">Home</a> |
+        <a href="About Us.html">About Us</a> |
+        <a href="Products.html">Products</a> |
+        <a href="Services.html">Services</a> |
+        <a href="Enquiry.html">Enquiry</a> |
+        <a href="Contact Us.html">Contact Us</a>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:info@gamestore.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  
+
+  <script>
+  window.addEventListener("scroll", function() {
+    if (window.scrollY > 50) {
+      document.body.classList.add("scrolled");
+    } else {
+      document.body.classList.remove("scrolled");12
+    }
+  });
+</script>
+</body>
+</html>
